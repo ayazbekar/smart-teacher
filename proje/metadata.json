@@ -1,0 +1,7 @@
+{
+  "name": "SmartTeacher AI",
+  "description": "Modern AI-powered education platform for students with personalized tutoring, question solving, and gamified learning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

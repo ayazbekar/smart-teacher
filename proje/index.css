@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-luxury-gold: #D4AF37;
+  --color-luxury-cream: #f5f2ed;
+  --color-luxury-ink: #1a1a1a;
+  --color-luxury-paper: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-luxury-cream text-luxury-ink font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.luxury-card {
+  @apply bg-white rounded-[32px] border border-black/5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-500;
+}
+
+.luxury-button {
+  @apply rounded-full px-8 py-3 font-display text-[11px] font-bold uppercase tracking-[0.2em] transition-all duration-300 active:scale-95;
+}
+
+.luxury-gradient {
+  @apply bg-gradient-to-br from-[#1a1a1a] via-[#2a2a2a] to-[#1a1a1a];
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-xl border border-white/20;
+}
+
+.prose {
+  @apply text-luxury-ink leading-relaxed font-sans;
+}
+
+.prose p {
+  @apply mb-4;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  @apply font-serif font-medium text-luxury-ink mt-6 mb-3;
+}
+
+.prose ul, .prose ol {
+  @apply ml-6 mb-4 list-disc;
+}
+
+.prose code {
+  @apply bg-black/5 px-1.5 py-0.5 rounded text-luxury-ink font-mono text-[0.9em];
+}
+
+.prose pre {
+  @apply bg-luxury-ink text-white p-4 rounded-2xl overflow-x-auto mb-4 font-mono text-sm;
+}
+
+.prose blockquote {
+  @apply border-l-2 border-luxury-gold pl-4 italic text-luxury-ink/70 mb-4;
+}
